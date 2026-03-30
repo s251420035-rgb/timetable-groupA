@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<title>GROUP A Timetable</title>
+
+<style>
+body{
+    font-family: 'Segoe UI', sans-serif;
+    background: #f5f7ff;
+    margin:0;
+    padding:20px;
+}
+
+h1{
+    text-align:center;
+    color:#333;
+}
+
+#clock {
+    text-align: center;
+    font-size: 24px; /* Larger font size for current time */
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Make the "Day" column font bigger */
+td.time {
+    font-size: 16px; /* Larger font size for Day cells */
+}
+
+/* Styling the table */
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Style the first column (Day) in blue, keep the background color consistent */
+th:first-child, td:first-child {
+    background-color: #4a6cf7; /* Blue */
+    color: white; /* For contrast */
+}
+
+th{
+    background:#4a6cf7;
+    color:white;
+    padding:15px;
+    font-size:14px;
+    position: sticky;
+    top: 0; /* Optional: keeps header fixed when scrolling */
+}
+
+td{
+    border:1px solid #eee;
+    padding:10px;
+    vertical-align:top;
+    font-size:13px;
+}
+
+/* Optional: Add transition for smooth color change */
+th, td {
+    transition: background-color 3.0s;
+}
+
+.time{
+    background:#eef3ff;
+    font-weight:bold;
+    text-align:center;
+}
+
+.subject{
+    background:#f5f7ff;
+    border-radius:8px;
+    padding:8px;
+}
+
+.subject strong{
+    display:block;
+    color:#2c3e50;
+}
+
+.teacher{
+    font-size:12px;
+    color:#666;
+}
+</style>
+</head>
+<body>
+
+<h1>📅 GROUP A Timetable</h1>
+
+<!-- Clock display -->
+<div id="clock">Loading current time...</div>
+
+<table>
+<tr>
+<th>Day</th>
+<th>09:00 - 09:50</th>
+<th>10:00 - 10:50</th>
+<th>11:00 - 11:50</th>
+<th>13:00 - 13:50</th>
+<th>16:00 - 16:50</th>
+<th>17:00 - 18:50</th>
+</tr>
+
+<tr>
+<td class="time">Monday</td>
+<td></td>
+<td>
+<div class="subject">
+<strong>SMM10603</strong>
+Organizational Communication
+<div class="teacher">Nor’Izah Binti Ahmad</div>
+</div>
+</td>
+<td></td>
+<td></td>
+<td>
+<div class="subject">
+<strong>SMM10003</strong>
+Principles of Human Computer
+<div class="teacher">Adila Binti Ismail</div>
+</div>
+</td>
+<td>
+<div class="subject">
+<strong>SMB41002 (A1)</strong>
+Bahasa Melayu 
+<div class="teacher">Asliza Binti Abdul Rahim <br>
+            (BK-D)</div>
+</div>
+</td>
+</tr>
+
+<tr>
+<td class="time">Tuesday</td>
+<td>
+<div class="subject">
+<strong>SMM10803</strong>
+Introduction to Programming
+<div class="teacher">Mohd Noorulfakri Bin Yaacob <br>
+            </div>
+</div> 
+</td>
+<td>
+<div class="subject">
+<strong>SMM10803</strong>
+Introduction to Programming (Lecture B)
+<div class="teacher">Mohd Noorulfakri Bin Yaacob <br>
+          (BK-17)</div>
+</div>
+</td>
+<td></td>
+<td></td>
+<td>
+<div class="subject">
+<strong>SMM10003</strong>
+Principles of Human Computer
+<div class="teacher">Adila Binti Ismail</div>
+</div>
+</td>
+<td></td>
+</tr>
+
+<tr>
+<td class="time">Wednesday</td>
+<td></td>
+<td>
+<div class="subject">
+<strong>SMM10603</strong>
+Visual Communication (Lecture B)
+<div class="teacher">Mariam Binti Idris <br>
+            (BK-17)</div>
+</div>
+</td>
+<td>
+<div class="subject">
+<strong>SMM10603</strong>
+Visual Communication
+<div class="teacher">Mariam Binti Idris <br>
+</div>
+</td>
+<td></td>
+<td>
+<div class="subject">
+<strong>SMB10102</strong>
+Preparatory English
+<div class="teacher">Khairul Hisham Bin Jamaluddin <br>
+            (BK-B)</div>
+</div>
+</td>
+<td></td> <!-- Empty cell for 17:00 - 18:50 -->
+</tr>
+
+<tr>
+<td class="time">Thursday</td>
+<td>
+<div class="subject">
+<strong>SMU13102</strong>
+Penghayatan Etika & Peradaban
+<div class="teacher">Mohd Izwan Izhar Bin Haris <br>
+            (DK-1)</div>
+</div>
+</td>
+<td>
+<div class="subject">
+<strong>SMM10703</strong>
+Creative & Innovative Skills
+<div class="teacher">Habeebullah Bin Affandy <br> 
+            (BK-D)</div>
+</div>
+</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td> <!-- Empty cell for 17:00 - 18:50 -->
+</tr>
+
+<tr>
+<td class="time">Friday</td>
+<td></td>
+<td>
+<div class="subject">
+<strong>SMM10903</strong>
+Principles of Human Computer (Lecture A)
+<div class="teacher">Adila Binti Ismail <br>
+            (DK-A)</div>
+</div>
+</td>
+<td></td>
+<td></td>
+<td>
+<div class="subject">
+<strong>SMM10603</strong>
+Organizational Communication (Lecture B)
+<div class="teacher">Nor'Izah Binti Ahmad <br> 
+            (BK-18)</div>
+</div>
+</td>
+<td></td> <!-- Empty cell for 17:00 - 18:50 -->
+</tr>
+
+</table>
+
+<script>
+// Function to update the clock every second
+function updateClock() {
+    const clockElement = document.getElementById('clock');
+    const now = new Date();
+    const options = { hour: '2-digit', minute: '2-digit', second: '2-digit' };
+    const timeString = now.toLocaleTimeString([], options);
+    clockElement.textContent = 'Current Time: ' + timeString;
+}
+
+// Function to generate a random color
+function getRandomColor() {
+    const letters = '0123456789ABCDEF';
+    let color = '#';
+    for (let i = 0; i < 6; i++) {
+        color += letters[Math.floor(Math.random() * 16)];
+    }
+    return color;
+}
+
+// Function to change the colors of columns periodically
+function changeColumnColors() {
+    const headerCells = document.querySelectorAll('th');
+    const bodyRows = document.querySelectorAll('table tr');
+
+    // For each column index (skip header row)
+    for (let colIndex = 0; colIndex < headerCells.length; colIndex++) {
+        const color = getRandomColor();
+
+        // Change header cell background
+        headerCells[colIndex].style.backgroundColor = color;
+
+        // Change all cells in this column
+        bodyRows.forEach(row => {
+            const cells = row.querySelectorAll('td, th');
+            if (cells.length > colIndex) {
+                cells[colIndex].style.backgroundColor = color;
+            }
+        });
+    }
+}
+
+// Initialize clock and start column color change interval
+setInterval(updateClock, 1000);
+updateClock(); // initial call
+
+// Change column colors every 2 seconds
+setInterval(changeColumnColors, 2000);
+</script>
+
+</body>
+</html>
